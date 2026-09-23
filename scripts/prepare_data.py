@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+# -*- coding: utf-8 -*-
 """
 scripts/prepare_data.py
 ========================
@@ -24,8 +25,13 @@ What this script does
 """
 
 import sys
+import io
 import pathlib
 import time
+
+# Force UTF-8 output on Windows terminals that default to cp1252
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 # Ensure project root is on the path when run from any directory
 _ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -61,9 +67,9 @@ MODELS_DIR.mkdir(parents=True, exist_ok=True)
 # ---------------------------------------------------------------------------
 
 def _banner(text: str) -> None:
-    print(f"\n{'─' * 60}")
+    print(f"\n{'=' * 60}")
     print(f"  {text}")
-    print(f"{'─' * 60}")
+    print(f"{'=' * 60}")
 
 
 def _extract_split(files: list, catalogue: pd.DataFrame, rpm: float = 1750.0) -> pd.DataFrame:
@@ -80,7 +86,7 @@ def _extract_split(files: list, catalogue: pd.DataFrame, rpm: float = 1750.0) ->
         df_f["load_hp"]  = row["load_hp"]
         df_f["filename"] = fname
         rows.append(df_f)
-        print(f"    {fname:12s}  →  {len(df_f):>5,} windows  [{row['label']}  {row['load_hp']} HP]")
+        print(f"    {fname:12s}  ->  {len(df_f):>5,} windows  [{row['label']}  {row['load_hp']} HP]")
     return pd.concat(rows, ignore_index=True)
 
 
@@ -165,10 +171,10 @@ def main() -> None:
     _banner(f"Done in {elapsed:.1f} s")
     print("  All feature CSVs and models are ready.")
     print()
-    print("  ▶  Launch the app with:")
-    print("       streamlit run app/main.py")
+    print("  >>  Launch the app with:")
+    print("        streamlit run app/main.py")
     print()
-    print("  ▶  Run the notebooks for step-by-step explanations:")
+    print("  >>  Run the notebooks for step-by-step explanations:")
     print("       jupyter notebook")
     print()
 
