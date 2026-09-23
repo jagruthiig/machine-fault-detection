@@ -1,0 +1,67 @@
+﻿# Raw data (large binary files - download separately)
+data/raw/
+data/processed/
+
+# Feature CSVs - generated; do not commit
+data/features/*.csv
+
+# Keep empty directories visible on GitHub
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/features/.gitkeep
+!models/.gitkeep
+
+# Trained model artefacts
+models/*.pkl
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+site/
+
+# Testing and coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Reports / outputs
+reports/figures/*.png
+reports/figures/*.pdf
+reports/figures/*.svg
