@@ -3,7 +3,7 @@
 [![CI](https://github.com/jagruthiig/machine-fault-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/jagruthiig/machine-fault-detection/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![scikit--learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/
+[![scikit--learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
 **A vibration-signal machine-learning project that explores bearing condition monitoring, anomaly detection, and fault classification using the Case Western Reserve University (CWRU) Bearing Dataset.**
 
