@@ -1,6 +1,6 @@
 [build-system]
 requires = ["setuptools>=68", "wheel"]
-build-backend = "setuptools.backends.legacy:build"
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "machine-fault-detection"
@@ -40,7 +40,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/<your-username>/machine-fault-detection"
+Homepage = "https://github.com/jagruthiig/machine-fault-detection"
 Dataset  = "https://engineering.case.edu/bearingdatacenter"
 
 [tool.setuptools.packages.find]

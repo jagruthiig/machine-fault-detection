@@ -123,7 +123,7 @@ The dashboard provides:
 ## 📁 Project Structure
 
 ```text
-Machine-fault-detection/
+machine-fault-detection/
 │
 ├── app/          # Streamlit dashboard
 ├── data/         # Dataset / data references
@@ -141,7 +141,7 @@ Machine-fault-detection/
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/jagruthigadila564-dotcom/Machine-fault-detection.git
+git clone https://github.com/jagruthiig/machine-fault-detection.git
 cd Machine-fault-detection
 
 python -m venv .venv
